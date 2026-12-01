@@ -1,24 +1,20 @@
-ï»¿# PêÂ­lulas de Ouro ê¢â¬â IA em projetos prêÂ¡ticos
+[![arckhe-pilulasdeouro — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Pílulas de Ouro — IA em projetos práticos
 
+Curso em português no formato ARCKHÉ AI v2: **4 trilhas, 12 módulos, 72 tópicos e 12 práticas**. Inclui exemplos, exercícios com conferência, dois projetos de conclusão, progresso de leitura, dúvidas, grifos, anotações e exportação da jornada.
 
-Curso em portuguêÂªs no formato ARCKHÉ v2: **4 trilhas, 12 mêÂ³dulos, 72 têÂ³picos e 12 prêÂ¡ticas**. Inclui exemplos, exercêÂ­cios com conferêÂªncia, dois projetos de conclusêÂ£o, progresso de leitura, dêÂºvidas, grifos, anotaêÂ§êÂµes e exportaêÂ§êÂ£o da jornada.
-
-[Abrir o curso](https://linnoff88-dev.github.io/arckhe-/) êÂ· [Materiais do aluno](https://linnoff88-dev.github.io/arckhe-/materiais/) êÂ· [Plano de projetos](PLANO-PROJETOS.md)
+[Abrir o curso](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/) · [Materiais do aluno](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/materiais/) · [Plano de projetos](PLANO-PROJETOS.md)
 
 ## Estudar
 
-Comece pelos fundamentos ou escolha uma trilha no êÂ­ndice. Marque os têÂ³picos lidos e selecione trechos para grifar/anotar. O progresso fica no navegador: use **Minha jornada ê¢â â Exportar** para guardar uma cêÂ³pia ou mudar de dispositivo. Sem JavaScript, o conteêÂºdo permanece disponêÂ­vel para leitura.
+Comece pelos fundamentos ou escolha uma trilha no índice. Marque os tópicos lidos e selecione trechos para grifar/anotar. O progresso fica no navegador: use **Minha jornada → Exportar** para guardar uma cópia ou mudar de dispositivo. Sem JavaScript, o conteúdo permanece disponível para leitura.
 
-A estimativa de sete horas inclui as prêÂ¡ticas; adapte o ritmo êÂ  sua experiêÂªncia. Os exemplos usam dados fictêÂ­cios. As ferramentas externas podem exigir instalaêÂ§êÂ£o ou conta prêÂ³pria.
+A estimativa de sete horas inclui as práticas; adapte o ritmo à sua experiência. Os exemplos usam dados fictícios. As ferramentas externas podem exigir instalação ou conta própria.
 
 ## Editar e executar
 
-Requer Python 3. O conteêÂºdo editorial estêÂ¡ em `conteudo/curso.json`; as pêÂ¡ginas sêÂ£o geradas, sem dependêÂªncias de build externas.
+Requer Python 3. O conteúdo editorial está em `conteudo/curso.json`; as páginas são geradas, sem dependências de build externas.
 
 ```bash
 python3 scripts/gerar_curso.py
@@ -26,31 +22,24 @@ python3 scripts/verificar_curso.py
 python3 -m http.server 8766
 ```
 
-Abra `http://localhost:8766`. Edite textos no JSON, estrutura no gerador e apresentaêÂ§êÂ£o/interaêÂ§êÂµes em `assets/`. Regere as pêÂ¡ginas antes de commitar.
+Abra `http://localhost:8766`. Edite textos no JSON, estrutura no gerador e apresentação/interações em `assets/`. Regere as páginas antes de commitar.
 
-- `curso/`: êÂ­ndices das quatro trilhas e mêÂ³dulos completos.
-- `materiais/`: fichas prêÂ¡ticas, CSV fictêÂ­cio e curso em Markdown.
+- `curso/`: índices das quatro trilhas e módulos completos.
+- `materiais/`: fichas práticas, CSV fictício e curso em Markdown.
 - `assets/`: fontes locais, estilos e aprendizagem.
-- `PLANO-PROJETOS.md`: portfêÂ³lio de 12 projetos propostos; implementaêÂ§êÂµes futuras.
-- `PRODUCT.md` e `DESIGN.md`: decisêÂµes de produto e interface.
+- `PLANO-PROJETOS.md`: portfólio de 12 projetos propostos; implementações futuras.
+- `PRODUCT.md` e `DESIGN.md`: decisões de produto e interface.
 
-## PublicaêÂ§êÂ£o e privacidade
+## Publicação e privacidade
 
-GitHub Pages publica a raiz da branch `main` deste repositêÂ³rio. O curso e seus materiais editoriais ficam versionados aqui. Materiais privados de preparaêÂ§êÂ£o em `down/`, mêÂ­dias, transcriêÂ§êÂµes e ferramentas de coleta sêÂ£o excluêÂ­dos pelo `.gitignore` e nêÂ£o fazem parte da publicaêÂ§êÂ£o.
+GitHub Pages publica a raiz da branch `main` deste repositório. O curso e seus materiais editoriais ficam versionados aqui. Materiais privados de preparação em `down/`, mídias, transcrições e ferramentas de coleta são excluídos pelo `.gitignore` e não fazem parte da publicação.
 
-A licenêÂ§a da fonte Inter acompanha os arquivos em `assets/inter-LICENSE.txt`.
+A licença da fonte Inter acompanha os arquivos em `assets/inter-LICENSE.txt`.
 
-<!-- ARCKHÉ-backlink:v1 -->
+<!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/275-pilulas-de-ouro-ia-em-projetos-praticos/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-<!-- /ARCKHÉ-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/cursos/275-pilulas-de-ouro-ia-em-projetos-praticos/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/cursos/)
+<!-- /arckhe-backlink:v1 -->
