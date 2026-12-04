@@ -39,7 +39,7 @@ A licença da fonte Inter acompanha os arquivos em `assets/inter-LICENSE.txt`.
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/cursos/275-pilulas-de-ouro-ia-em-projetos-praticos/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/)
 <!-- /arckhe-backlink:v1 -->

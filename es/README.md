@@ -2,7 +2,7 @@
 
 Curso en portugués en formato ARCKHÉ v2: **4 trilhas, 12 módulos, 72 tópicos y 12 prácticas**. Incluye ejemplos, ejercicios con verificación, dos proyectos de cierre, progreso de lectura, dudas, resaltados, anotaciones y exportación del recorrido.
 
-[Abrir el curso](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/arckhe-/) · [Materiales del alumno](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/arckhe-/materiais/) · [Plan de proyectos](PLANO-PROJETOS.md)
+[Abrir el curso](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/) · [Materiales del alumno](https://linnoff88-dev.github.io/arckhe-pilulasdeouro/materiais/) · [Plan de proyectos](PLANO-PROJETOS.md)
 
 ## Estudiar
 
